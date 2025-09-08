@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Music",
+  "description": "A Spotify-like music streaming platform that uses Gemini for personalized recommendations. Discover, search, and enjoy playlists tailored to your mood.",
+  "requestFramePermissions": []
+}
